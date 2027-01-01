@@ -1,0 +1,1214 @@
+{
+"Accipiter cooperii": {
+"f": "accipiter-cooperii.m4a",
+"by": "Lisa C",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/100244603"
+},
+"Accipiter striatus": {
+"f": "accipiter-striatus.m4a",
+"by": "lgerstein78",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/125654952"
+},
+"Actitis macularius": {
+"f": "actitis-macularius.m4a",
+"by": "Fiana Shapiro",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/358114514"
+},
+"Agelaius phoeniceus": {
+"f": "agelaius-phoeniceus.m4a",
+"by": "Misha Zitser",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/156525079"
+},
+"Aix sponsa": {
+"f": "aix-sponsa.m4a",
+"by": "Misha Zitser",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/265153224"
+},
+"Anas acuta": {
+"f": "anas-acuta.m4a",
+"by": "Sean Cozart",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/107774201"
+},
+"Anas crecca": {
+"f": "anas-crecca.m4a",
+"by": "Sam Darmstadt",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/220346189"
+},
+"Anas platyrhynchos": {
+"f": "anas-platyrhynchos.m4a",
+"by": "Dakota Parish",
+"lic": "CC BY",
+"url": "https://www.inaturalist.org/observations/213466424"
+},
+"Anas rubripes": {
+"f": "anas-rubripes.m4a",
+"by": "an iNaturalist observer",
+"lic": "CC0",
+"url": "https://www.inaturalist.org/observations/414817649"
+},
+"Archilochus colubris": {
+"f": "archilochus-colubris.m4a",
+"by": "Lor",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/320443627"
+},
+"Ardea alba": {
+"f": "ardea-alba.m4a",
+"by": "Bill Grantham",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/288163661"
+},
+"Ardea herodias": {
+"f": "ardea-herodias.m4a",
+"by": "Don Abrams",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/18169387"
+},
+"Arenaria interpres": {
+"f": "arenaria-interpres.m4a",
+"by": "Ryan Dahms",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/318622557"
+},
+"Aythya americana": {
+"f": "aythya-americana.m4a",
+"by": "Frank Lenik",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/149242552"
+},
+"Aythya collaris": {
+"f": "aythya-collaris.m4a",
+"by": "Norma Malinowski",
+"lic": "CC BY",
+"url": "https://www.inaturalist.org/observations/368229161"
+},
+"Aythya marila": {
+"f": "aythya-marila.m4a",
+"by": "Nathaniel Sharp",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/68467971"
+},
+"Baeolophus bicolor": {
+"f": "baeolophus-bicolor.m4a",
+"by": "joshuallevy",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/341078671"
+},
+"Bombycilla cedrorum": {
+"f": "bombycilla-cedrorum.m4a",
+"by": "megnd",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/22423100"
+},
+"Branta bernicla": {
+"f": "branta-bernicla.m4a",
+"by": "Sarah Kulis",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/198496107"
+},
+"Branta canadensis": {
+"f": "branta-canadensis.m4a",
+"by": "an iNaturalist observer",
+"lic": "CC0",
+"url": "https://www.inaturalist.org/observations/343301392"
+},
+"Bubo virginianus": {
+"f": "bubo-virginianus.m4a",
+"by": "Brenna Farrell",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/220360023"
+},
+"Bucephala albeola": {
+"f": "bucephala-albeola.m4a",
+"by": "Kiera Scott",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/134815258"
+},
+"Bucephala clangula": {
+"f": "bucephala-clangula.m4a",
+"by": "Greg Johnson",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/145680606"
+},
+"Buteo jamaicensis": {
+"f": "buteo-jamaicensis.m4a",
+"by": "lamiafaae",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/263110452"
+},
+"Buteo lineatus": {
+"f": "buteo-lineatus.m4a",
+"by": "Brenna Farrell",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/13919680"
+},
+"Buteo platypterus": {
+"f": "buteo-platypterus.m4a",
+"by": "Susan Elliott",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/85235371"
+},
+"Butorides virescens": {
+"f": "butorides-virescens.m4a",
+"by": "karenandphillip",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/50160074"
+},
+"Calidris alba": {
+"f": "calidris-alba.m4a",
+"by": "Sam Darmstadt",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/283349120"
+},
+"Calidris alpina": {
+"f": "calidris-alpina.m4a",
+"by": "Sam Darmstadt",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/293369470"
+},
+"Calidris melanotos": {
+"f": "calidris-melanotos.m4a",
+"by": "Nathaniel Sharp",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/141203171"
+},
+"Calidris minutilla": {
+"f": "calidris-minutilla.m4a",
+"by": "Linzy L.",
+"lic": "CC BY-SA",
+"url": "https://www.inaturalist.org/observations/313173003"
+},
+"Calidris pusilla": {
+"f": "calidris-pusilla.m4a",
+"by": "Sam Darmstadt",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/292599575"
+},
+"Cardinalis cardinalis": {
+"f": "cardinalis-cardinalis.m4a",
+"by": "Kare✌🏽",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/287329892"
+},
+"Cathartes aura": {
+"f": "cathartes-aura.m4a",
+"by": "kristina-scanlon",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/201382550"
+},
+"Catharus fuscescens": {
+"f": "catharus-fuscescens.m4a",
+"by": "roy pilcher",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/123537439"
+},
+"Catharus guttatus": {
+"f": "catharus-guttatus.m4a",
+"by": "Nick Kleinschmidt",
+"lic": "CC BY",
+"url": "https://www.inaturalist.org/observations/116004813"
+},
+"Catharus ustulatus": {
+"f": "catharus-ustulatus.m4a",
+"by": "Shawn Taylor",
+"lic": "CC BY",
+"url": "https://www.inaturalist.org/observations/78260226"
+},
+"Certhia americana": {
+"f": "certhia-americana.m4a",
+"by": "Scott Harris",
+"lic": "CC BY",
+"url": "https://www.inaturalist.org/observations/263478536"
+},
+"Chaetura pelagica": {
+"f": "chaetura-pelagica.m4a",
+"by": "elschongar",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/83208562"
+},
+"Charadrius melodus": {
+"f": "charadrius-melodus.m4a",
+"by": "Susan Fawcett",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/288568649"
+},
+"Charadrius semipalmatus": {
+"f": "charadrius-semipalmatus.m4a",
+"by": "ben_tk",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/389059347"
+},
+"Charadrius vociferus": {
+"f": "charadrius-vociferus.m4a",
+"by": "zephyr014",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/339347134"
+},
+"Chroicocephalus philadelphia": {
+"f": "chroicocephalus-philadelphia.m4a",
+"by": "Wayne Longbottom",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/152066601"
+},
+"Circus hudsonius": {
+"f": "circus-hudsonius.m4a",
+"by": "John Hiebert",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/148734973"
+},
+"Cistothorus palustris": {
+"f": "cistothorus-palustris.m4a",
+"by": "Luis Agosto",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/224534762"
+},
+"Clangula hyemalis": {
+"f": "clangula-hyemalis.m4a",
+"by": "Sam Darmstadt",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/106094076"
+},
+"Coccyzus americanus": {
+"f": "coccyzus-americanus.m4a",
+"by": "Kristy",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/390605985"
+},
+"Colaptes auratus": {
+"f": "colaptes-auratus.m4a",
+"by": "Gavin Slater",
+"lic": "CC BY",
+"url": "https://www.inaturalist.org/observations/105640364"
+},
+"Columba livia": {
+"f": "columba-livia.m4a",
+"by": "Misha Zitser",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/393356385"
+},
+"Contopus virens": {
+"f": "contopus-virens.m4a",
+"by": "Dillon",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/392743838"
+},
+"Coragyps atratus": {
+"f": "coragyps-atratus.m4a",
+"by": "swift_pineapple",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/385099585"
+},
+"Corthylio calendula": {
+"f": "corthylio-calendula.m4a",
+"by": "Michael Warner",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/411636531"
+},
+"Corvus brachyrhynchos": {
+"f": "corvus-brachyrhynchos.m4a",
+"by": "Chelsea Clifford",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/258399064"
+},
+"Corvus corax": {
+"f": "corvus-corax.m4a",
+"by": "mibirdwatcher60",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/102184456"
+},
+"Corvus ossifragus": {
+"f": "corvus-ossifragus.m4a",
+"by": "embrenhar",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/120873439"
+},
+"Cyanocitta cristata": {
+"f": "cyanocitta-cristata.m4a",
+"by": "Misha Zitser",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/343635329"
+},
+"Cygnus columbianus": {
+"f": "cygnus-columbianus.m4a",
+"by": "Scott Harris",
+"lic": "CC BY",
+"url": "https://www.inaturalist.org/observations/148659401"
+},
+"Cygnus olor": {
+"f": "cygnus-olor.m4a",
+"by": "bunniyak",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/166310076"
+},
+"Dolichonyx oryzivorus": {
+"f": "dolichonyx-oryzivorus.m4a",
+"by": "joannerusso",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/45864557"
+},
+"Dryobates pubescens": {
+"f": "dryobates-pubescens.m4a",
+"by": "Nathan Klay",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/349909982"
+},
+"Dryobates villosus": {
+"f": "dryobates-villosus.m4a",
+"by": "kilasiak",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/49533077"
+},
+"Dryocopus pileatus": {
+"f": "dryocopus-pileatus.m4a",
+"by": "Susan Elliott",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/100706049"
+},
+"Dumetella carolinensis": {
+"f": "dumetella-carolinensis.m4a",
+"by": "jmole",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/362568420"
+},
+"Egretta thula": {
+"f": "egretta-thula.m4a",
+"by": "an iNaturalist observer",
+"lic": "CC0",
+"url": "https://www.inaturalist.org/observations/14141308"
+},
+"Empidonax alnorum": {
+"f": "empidonax-alnorum.m4a",
+"by": "an iNaturalist observer",
+"lic": "CC0",
+"url": "https://www.inaturalist.org/observations/286161325"
+},
+"Empidonax minimus": {
+"f": "empidonax-minimus.m4a",
+"by": "Noah Strycker",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/164749670"
+},
+"Empidonax traillii": {
+"f": "empidonax-traillii.m4a",
+"by": "Donna J. Parry",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/162047961"
+},
+"Empidonax virescens": {
+"f": "empidonax-virescens.m4a",
+"by": "Leila Dasher",
+"lic": "CC BY",
+"url": "https://www.inaturalist.org/observations/279956201"
+},
+"Eremophila alpestris": {
+"f": "eremophila-alpestris.m4a",
+"by": "emxpsc94",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/27662526"
+},
+"Eudocimus albus": {
+"f": "eudocimus-albus.m4a",
+"by": "Bill Grantham",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/284519334"
+},
+"Falco columbarius": {
+"f": "falco-columbarius.m4a",
+"by": "Travis Suckow",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/176767540"
+},
+"Falco sparverius": {
+"f": "falco-sparverius.m4a",
+"by": "Brady O'Brien",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/168068867"
+},
+"Fulica americana": {
+"f": "fulica-americana.m4a",
+"by": "James Bailey",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/276936239"
+},
+"Gavia immer": {
+"f": "gavia-immer.m4a",
+"by": "Mandatory Walk",
+"lic": "CC BY",
+"url": "https://www.inaturalist.org/observations/200456676"
+},
+"Gavia stellata": {
+"f": "gavia-stellata.m4a",
+"by": "Anthony",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/219795362"
+},
+"Geothlypis trichas": {
+"f": "geothlypis-trichas.m4a",
+"by": "Gregg Gorton",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/359821409"
+},
+"Haematopus palliatus": {
+"f": "haematopus-palliatus.m4a",
+"by": "Misha Zitser",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/284257871"
+},
+"Haemorhous mexicanus": {
+"f": "haemorhous-mexicanus.m4a",
+"by": "j2gilmer",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/290258280"
+},
+"Haemorhous purpureus": {
+"f": "haemorhous-purpureus.m4a",
+"by": "Daria Semenova",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/193674326"
+},
+"Haliaeetus leucocephalus": {
+"f": "haliaeetus-leucocephalus.m4a",
+"by": "Robert Brewer",
+"lic": "CC BY",
+"url": "https://www.inaturalist.org/observations/339186324"
+},
+"Hirundo rustica": {
+"f": "hirundo-rustica.m4a",
+"by": "Misha Zitser",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/178352519"
+},
+"Hydroprogne caspia": {
+"f": "hydroprogne-caspia.m4a",
+"by": "Ben Johnson",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/74521169"
+},
+"Hylocichla mustelina": {
+"f": "hylocichla-mustelina.m4a",
+"by": "Misha Zitser",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/281473160"
+},
+"Icterus galbula": {
+"f": "icterus-galbula.m4a",
+"by": "dgmiller",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/7714622"
+},
+"Icterus spurius": {
+"f": "icterus-spurius.m4a",
+"by": "Glenn Perricone",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/359488245"
+},
+"Junco hyemalis": {
+"f": "junco-hyemalis.m4a",
+"by": "James M. Maley",
+"lic": "CC BY",
+"url": "https://www.inaturalist.org/observations/48951937"
+},
+"Larus argentatus": {
+"f": "larus-argentatus.m4a",
+"by": "Chalon Boesel",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/260007301"
+},
+"Larus delawarensis": {
+"f": "larus-delawarensis.m4a",
+"by": "Nathaniel Sharp",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/164524537"
+},
+"Larus marinus": {
+"f": "larus-marinus.m4a",
+"by": "Nick Tepper",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/46584253"
+},
+"Leiothlypis peregrina": {
+"f": "leiothlypis-peregrina.m4a",
+"by": "Donald Davesne",
+"lic": "CC BY",
+"url": "https://www.inaturalist.org/observations/293420701"
+},
+"Leucophaeus atricilla": {
+"f": "leucophaeus-atricilla.m4a",
+"by": "gwoods1022",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/357701335"
+},
+"Limnodromus griseus": {
+"f": "limnodromus-griseus.m4a",
+"by": "Davis Provan",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/196102035"
+},
+"Lophodytes cucullatus": {
+"f": "lophodytes-cucullatus.m4a",
+"by": "LJEnterprises",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/108906185"
+},
+"Mareca americana": {
+"f": "mareca-americana.m4a",
+"by": "jonathan8800",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/254544406"
+},
+"Mareca strepera": {
+"f": "mareca-strepera.m4a",
+"by": "Sean Cozart",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/26230100"
+},
+"Megaceryle alcyon": {
+"f": "megaceryle-alcyon.m4a",
+"by": "an iNaturalist observer",
+"lic": "CC0",
+"url": "https://www.inaturalist.org/observations/350421573"
+},
+"Megascops asio": {
+"f": "megascops-asio.m4a",
+"by": "Misha Zitser",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/313424438"
+},
+"Melanerpes carolinus": {
+"f": "melanerpes-carolinus.m4a",
+"by": "Maureen Clare Murphy",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/152760197"
+},
+"Melanerpes erythrocephalus": {
+"f": "melanerpes-erythrocephalus.m4a",
+"by": "thesoulflowers",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/349858697"
+},
+"Melanitta americana": {
+"f": "melanitta-americana.m4a",
+"by": "fsut",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/107105554"
+},
+"Melanitta perspicillata": {
+"f": "melanitta-perspicillata.m4a",
+"by": "Denise Wight",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/37325891"
+},
+"Meleagris gallopavo": {
+"f": "meleagris-gallopavo.m4a",
+"by": "meubank15",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/331047850"
+},
+"Melospiza georgiana": {
+"f": "melospiza-georgiana.m4a",
+"by": "Nick Tepper",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/38071102"
+},
+"Melospiza melodia": {
+"f": "melospiza-melodia.m4a",
+"by": "orionlee01",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/290581635"
+},
+"Mergus merganser": {
+"f": "mergus-merganser.m4a",
+"by": "proprietarysean",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/387568639"
+},
+"Mergus serrator": {
+"f": "mergus-serrator.m4a",
+"by": "clt74",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/260368775"
+},
+"Mimus polyglottos": {
+"f": "mimus-polyglottos.m4a",
+"by": "robynsutton",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/96940049"
+},
+"Mniotilta varia": {
+"f": "mniotilta-varia.m4a",
+"by": "Karro Frost",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/82274724"
+},
+"Molothrus ater": {
+"f": "molothrus-ater.m4a",
+"by": "northerly",
+"lic": "CC BY",
+"url": "https://www.inaturalist.org/observations/342759101"
+},
+"Myiarchus crinitus": {
+"f": "myiarchus-crinitus.m4a",
+"by": "an iNaturalist observer",
+"lic": "CC0",
+"url": "https://www.inaturalist.org/observations/361325280"
+},
+"Nannopterum auritum": {
+"f": "nannopterum-auritum.m4a",
+"by": "Romas",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/52929070"
+},
+"Numenius phaeopus": {
+"f": "numenius-phaeopus.m4a",
+"by": "Linda Pardy",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/271126469"
+},
+"Oxyura jamaicensis": {
+"f": "oxyura-jamaicensis.m4a",
+"by": "samzanita",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/126080286"
+},
+"Pandion haliaetus": {
+"f": "pandion-haliaetus.m4a",
+"by": "Kitty LaBounty (deceased)",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/54004063"
+},
+"Parkesia motacilla": {
+"f": "parkesia-motacilla.m4a",
+"by": "Jim Dugan",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/45354029"
+},
+"Parkesia noveboracensis": {
+"f": "parkesia-noveboracensis.m4a",
+"by": "David Chernack",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/75659437"
+},
+"Passer domesticus": {
+"f": "passer-domesticus.m4a",
+"by": "butterfly546",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/69148355"
+},
+"Passerculus sandwichensis": {
+"f": "passerculus-sandwichensis.m4a",
+"by": "June H",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/341554534"
+},
+"Passerella iliaca": {
+"f": "passerella-iliaca.m4a",
+"by": "Misha Zitser",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/199369622"
+},
+"Passerina caerulea": {
+"f": "passerina-caerulea.m4a",
+"by": "Glenn Perricone",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/305285209"
+},
+"Passerina cyanea": {
+"f": "passerina-cyanea.m4a",
+"by": "wwrauscher",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/115648913"
+},
+"Pheucticus ludovicianus": {
+"f": "pheucticus-ludovicianus.m4a",
+"by": "Jeff Skrentny",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/116316986"
+},
+"Pipilo erythrophthalmus": {
+"f": "pipilo-erythrophthalmus.m4a",
+"by": "Brian",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/131188470"
+},
+"Piranga olivacea": {
+"f": "piranga-olivacea.m4a",
+"by": "Karro Frost",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/87832090"
+},
+"Piranga rubra": {
+"f": "piranga-rubra.m4a",
+"by": "PRSonnen",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/217466468"
+},
+"Plectrophenax nivalis": {
+"f": "plectrophenax-nivalis.m4a",
+"by": "Sam Darmstadt",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/223812335"
+},
+"Plegadis falcinellus": {
+"f": "plegadis-falcinellus.m4a",
+"by": "Brian Vigorito",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/114448732"
+},
+"Pluvialis squatarola": {
+"f": "pluvialis-squatarola.m4a",
+"by": "Mark Greene",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/204950664"
+},
+"Podiceps auritus": {
+"f": "podiceps-auritus.m4a",
+"by": "traceeogee",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/318636338"
+},
+"Podiceps grisegena": {
+"f": "podiceps-grisegena.m4a",
+"by": "amelia907",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/213205150"
+},
+"Podilymbus podiceps": {
+"f": "podilymbus-podiceps.m4a",
+"by": "Anthony",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/333025123"
+},
+"Poecile atricapillus": {
+"f": "poecile-atricapillus.m4a",
+"by": "joe dziewa",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/149741413"
+},
+"Poecile carolinensis": {
+"f": "poecile-carolinensis.m4a",
+"by": "an iNaturalist observer",
+"lic": "CC0",
+"url": "https://www.inaturalist.org/observations/360780240"
+},
+"Polioptila caerulea": {
+"f": "polioptila-caerulea.m4a",
+"by": "an iNaturalist observer",
+"lic": "CC0",
+"url": "https://www.inaturalist.org/observations/352167700"
+},
+"Progne subis": {
+"f": "progne-subis.m4a",
+"by": "George",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/75461400"
+},
+"Protonotaria citrea": {
+"f": "protonotaria-citrea.m4a",
+"by": "jtuttle",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/76765820"
+},
+"Quiscalus major": {
+"f": "quiscalus-major.m4a",
+"by": "Owen West",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/260903873"
+},
+"Quiscalus quiscula": {
+"f": "quiscalus-quiscula.m4a",
+"by": "Misha Zitser",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/250031130"
+},
+"Regulus satrapa": {
+"f": "regulus-satrapa.m4a",
+"by": "an iNaturalist observer",
+"lic": "CC0",
+"url": "https://www.inaturalist.org/observations/194914227"
+},
+"Riparia riparia": {
+"f": "riparia-riparia.m4a",
+"by": "clt74",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/287489798"
+},
+"Rynchops niger": {
+"f": "rynchops-niger.m4a",
+"by": "Misha Zitser",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/284257005"
+},
+"Sayornis phoebe": {
+"f": "sayornis-phoebe.m4a",
+"by": "Misha Zitser",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/404765045"
+},
+"Scolopax minor": {
+"f": "scolopax-minor.m4a",
+"by": "Tobin Brown",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/202120216"
+},
+"Seiurus aurocapilla": {
+"f": "seiurus-aurocapilla.m4a",
+"by": "MarkinMD",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/280183926"
+},
+"Setophaga americana": {
+"f": "setophaga-americana.m4a",
+"by": "Teresa Robeson",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/271766442"
+},
+"Setophaga caerulescens": {
+"f": "setophaga-caerulescens.m4a",
+"by": "Court Harding",
+"lic": "CC BY",
+"url": "https://www.inaturalist.org/observations/174364143"
+},
+"Setophaga castanea": {
+"f": "setophaga-castanea.m4a",
+"by": "Trent R. Stanley",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/221134450"
+},
+"Setophaga citrina": {
+"f": "setophaga-citrina.m4a",
+"by": "Davis Provan",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/157967274"
+},
+"Setophaga coronata": {
+"f": "setophaga-coronata.m4a",
+"by": "an iNaturalist observer",
+"lic": "CC0",
+"url": "https://www.inaturalist.org/observations/13166024"
+},
+"Setophaga discolor": {
+"f": "setophaga-discolor.m4a",
+"by": "Jon Cefus",
+"lic": "CC BY-NC-SA",
+"url": "https://www.inaturalist.org/observations/277295242"
+},
+"Setophaga dominica": {
+"f": "setophaga-dominica.m4a",
+"by": "Phillip Harpootlian",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/268660961"
+},
+"Setophaga fusca": {
+"f": "setophaga-fusca.m4a",
+"by": "David Lang",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/48270283"
+},
+"Setophaga magnolia": {
+"f": "setophaga-magnolia.m4a",
+"by": "nollster",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/12255688"
+},
+"Setophaga palmarum": {
+"f": "setophaga-palmarum.m4a",
+"by": "Guy Babineau",
+"lic": "CC BY",
+"url": "https://www.inaturalist.org/observations/335235661"
+},
+"Setophaga pensylvanica": {
+"f": "setophaga-pensylvanica.m4a",
+"by": "Paula Dreeszen",
+"lic": "CC BY",
+"url": "https://www.inaturalist.org/observations/222055967"
+},
+"Setophaga petechia": {
+"f": "setophaga-petechia.m4a",
+"by": "Sean Cozart",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/34712634"
+},
+"Setophaga pinus": {
+"f": "setophaga-pinus.m4a",
+"by": "Ashley M Bradford",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/268160446"
+},
+"Setophaga ruticilla": {
+"f": "setophaga-ruticilla.m4a",
+"by": "Jeffrey Harris",
+"lic": "CC BY",
+"url": "https://www.inaturalist.org/observations/127605421"
+},
+"Setophaga striata": {
+"f": "setophaga-striata.m4a",
+"by": "Sam Darmstadt",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/117931545"
+},
+"Setophaga tigrina": {
+"f": "setophaga-tigrina.m4a",
+"by": "barbaraw82",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/355303579"
+},
+"Setophaga virens": {
+"f": "setophaga-virens.m4a",
+"by": "Cody Porter",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/318400228"
+},
+"Sialia sialis": {
+"f": "sialia-sialis.m4a",
+"by": "Ashley",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/199520622"
+},
+"Sitta canadensis": {
+"f": "sitta-canadensis.m4a",
+"by": "Rafael D.",
+"lic": "CC BY-NC-SA",
+"url": "https://www.inaturalist.org/observations/191980458"
+},
+"Sitta carolinensis": {
+"f": "sitta-carolinensis.m4a",
+"by": "Christin New",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/97015373"
+},
+"Sitta pusilla": {
+"f": "sitta-pusilla.m4a",
+"by": "Donald Davesne",
+"lic": "CC BY",
+"url": "https://www.inaturalist.org/observations/298125707"
+},
+"Somateria mollissima": {
+"f": "somateria-mollissima.m4a",
+"by": "Nick Tepper",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/38308442"
+},
+"Spatula clypeata": {
+"f": "spatula-clypeata.m4a",
+"by": "jugbayjs",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/151392494"
+},
+"Spatula discors": {
+"f": "spatula-discors.m4a",
+"by": "sea-kangaroo",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/197172885"
+},
+"Sphyrapicus varius": {
+"f": "sphyrapicus-varius.m4a",
+"by": "mixxiechick",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/85531183"
+},
+"Spinus pinus": {
+"f": "spinus-pinus.m4a",
+"by": "Sally Anderson",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/73806780"
+},
+"Spinus tristis": {
+"f": "spinus-tristis.m4a",
+"by": "Gage Barnes",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/403398030"
+},
+"Spizella passerina": {
+"f": "spizella-passerina.m4a",
+"by": "Brett M",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/29848981"
+},
+"Spizella pusilla": {
+"f": "spizella-pusilla.m4a",
+"by": "nancylightfoot",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/268485529"
+},
+"Spizelloides arborea": {
+"f": "spizelloides-arborea.m4a",
+"by": "Sam Darmstadt",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/110401793"
+},
+"Stelgidopteryx serripennis": {
+"f": "stelgidopteryx-serripennis.m4a",
+"by": "panosse",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/269662363"
+},
+"Sterna forsteri": {
+"f": "sterna-forsteri.m4a",
+"by": "bruzzone",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/373598641"
+},
+"Sterna hirundo": {
+"f": "sterna-hirundo.m4a",
+"by": "Henry Holden",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/369408408"
+},
+"Sternula antillarum": {
+"f": "sternula-antillarum.m4a",
+"by": "Steven Kurniawidjaja",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/79903178"
+},
+"Strix varia": {
+"f": "strix-varia.m4a",
+"by": "kitemongoose",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/95440844"
+},
+"Sturnella magna": {
+"f": "sturnella-magna.m4a",
+"by": "roundy389",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/279469050"
+},
+"Sturnus vulgaris": {
+"f": "sturnus-vulgaris.m4a",
+"by": "Dean Firth",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/342849165"
+},
+"Tachycineta bicolor": {
+"f": "tachycineta-bicolor.m4a",
+"by": "Mason Holum",
+"lic": "CC BY",
+"url": "https://www.inaturalist.org/observations/269884128"
+},
+"Thalasseus maximus": {
+"f": "thalasseus-maximus.m4a",
+"by": "Christopher Hensel",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/129353599"
+},
+"Thryothorus ludovicianus": {
+"f": "thryothorus-ludovicianus.m4a",
+"by": "Rebecca Scott",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/242678873"
+},
+"Toxostoma rufum": {
+"f": "toxostoma-rufum.m4a",
+"by": "grey",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/265192169"
+},
+"Tringa flavipes": {
+"f": "tringa-flavipes.m4a",
+"by": "Anthony",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/287641629"
+},
+"Tringa melanoleuca": {
+"f": "tringa-melanoleuca.m4a",
+"by": "nancylightfoot",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/351718299"
+},
+"Tringa semipalmata": {
+"f": "tringa-semipalmata.m4a",
+"by": "Tom Norton",
+"lic": "CC BY",
+"url": "https://www.inaturalist.org/observations/225284815"
+},
+"Tringa solitaria": {
+"f": "tringa-solitaria.m4a",
+"by": "🐦‍⬛ Randolph (Randy) King 🐦‍⬛",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/210499773"
+},
+"Troglodytes aedon": {
+"f": "troglodytes-aedon.m4a",
+"by": "Wayne Longbottom",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/362447006"
+},
+"Troglodytes hiemalis": {
+"f": "troglodytes-hiemalis.m4a",
+"by": "Susan Fawcett",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/174213063"
+},
+"Turdus migratorius": {
+"f": "turdus-migratorius.m4a",
+"by": "butterfly546",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/46291887"
+},
+"Tyrannus tyrannus": {
+"f": "tyrannus-tyrannus.m4a",
+"by": "Tobin Brown",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/255545098"
+},
+"Vermivora cyanoptera": {
+"f": "vermivora-cyanoptera.m4a",
+"by": "Kyle Aldinger",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/271438075"
+},
+"Vireo flavifrons": {
+"f": "vireo-flavifrons.m4a",
+"by": "Kathy McAleese",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/120869098"
+},
+"Vireo gilvus": {
+"f": "vireo-gilvus.m4a",
+"by": "Marv Elliott",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/249552251"
+},
+"Vireo griseus": {
+"f": "vireo-griseus.m4a",
+"by": "James N. Stuart",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/366397101"
+},
+"Vireo olivaceus": {
+"f": "vireo-olivaceus.m4a",
+"by": "roy pilcher",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/120384355"
+},
+"Vireo solitarius": {
+"f": "vireo-solitarius.m4a",
+"by": "H. Grimes",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/335663576"
+},
+"Zenaida macroura": {
+"f": "zenaida-macroura.m4a",
+"by": "Misha Zitser",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/110276499"
+},
+"Zonotrichia albicollis": {
+"f": "zonotrichia-albicollis.m4a",
+"by": "Misha Zitser",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/197862416"
+},
+"Zonotrichia leucophrys": {
+"f": "zonotrichia-leucophrys.m4a",
+"by": "Jeff Skrentny",
+"lic": "CC BY-NC",
+"url": "https://www.inaturalist.org/observations/45265713"
+}
+}

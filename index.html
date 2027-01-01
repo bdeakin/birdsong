@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Birds heard this week</title>
+<meta name="description" content="Birds heard by a backyard listening station in New Jersey, over a painted river. Tap a bird for its map, notes and song.">
+<meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="art/northern-cardinal.webp">
+<meta property="og:title" content="Birds heard this week"><meta property="og:image" content="https://bdeakin.github.io/birdsong/river.webp">
+<style>:root{color-scheme:light}body{margin:0;background:#eef0e6;overflow:hidden;font:17px/1.5 "Avenir Next",Avenir,-apple-system,"Segoe UI",Roboto,sans-serif;color:#2a2420}birdsong-card{--header-height:0px}#wait{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:24px}</style></head>
+<body><p id="wait">Calling the birds…</p>
+<script type="module">
+const LIST = 'https://raw.githubusercontent.com/bdeakin/birdsong/data/birds.json';
+// show the station's own clock (New York) wherever the page is read
+const wall = (t, z) => { const p = Object.fromEntries(new Intl.DateTimeFormat('en-US', { timeZone: z, hourCycle: 'h23', year: 'numeric', month: 'numeric', day: 'numeric', hour: 'numeric', minute: 'numeric' }).formatToParts(t * 1000).map(x => [x.type, +x.value])); return Date.UTC(p.year, p.month - 1, p.day, p.hour, p.minute) / 1000 };
+async function birds() {
+  const r = await fetch(LIST); if (!r.ok) throw Error(r.status); const D = await r.json();
+  D.shift = wall(D.now, 'America/New_York') - wall(D.now, undefined);
+  for (const k of ['now', 'start', 'last_ok']) if (D[k]) D[k] += D.shift; for (const b of D.birds) if (b.last) b.last += D.shift;
+  return { ...D, setup: true, web: true };
+}
+try {
+  await import('./birdsong-card.js?v=10');
+  const card = document.createElement('birdsong-card'); card.setConfig({ title: 'Birds heard this week', web: true });
+  card.hass = { config: { latitude: 40.5, longitude: -74.0 }, callWS: birds };
+  document.getElementById('wait').remove(); document.body.append(card);
+} catch (e) { const w = document.getElementById('wait'); if (w) w.textContent = "The birds didn't load. Reload the page to try again." }
+</script></body></html>
