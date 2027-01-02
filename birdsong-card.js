@@ -28,13 +28,13 @@ const season = t => { const d = new Date(t * 1000); return `${d.getDate() <= 10 
 /* ---------- the river ---------- */
 /* Seats birds in loose rows, most heard first: flyers and tree birds above, water and shore birds along the bottom. */
 function compose(birds, W, H, tall) { // few birds: fewer rows, so each is bigger
-  const most = H < 480 ? 1 : Math.min(tall ? 4 : 3, Math.round((H - (tall ? 84 : 18) - 62) / 190)); let L;
+  const most = H < 480 ? 1 : Math.min(tall ? 4 : 3, Math.round((H - (tall ? 112 : 18) - 62) / 190)); let L;
   for (let nr = Math.min(2, most); nr <= most; nr++) { L = seat(birds, W, H, tall, nr); if (L.length <= 1) break }
   return L;
 }
 const CAP = 54; // room for the name, how usual it is, and when
 function seat(birds, W, H, tall, nr) {
-  const one = H < 480, top = tall ? 84 : one ? 54 : 18, foot = 62, rh = (H - top - foot) / nr, gap = tall ? 14 : 26, pages = [];
+  const one = H < 480, top = tall ? 112 : one ? 54 : 18, foot = 62, rh = (H - top - foot) / nr, gap = tall ? 14 : 26, pages = [];
   const measure = b => {
     const a = plate(b.name), area = (rh * (tall ? .82 : .9)) ** 2 * (.62 + .38 * a.z); // big birds bigger, small ones still easy to see
     let h = Math.sqrt(area / a.r), w = h * a.r; const k = Math.min(1, (rh * .98 - CAP) / h, (W * (tall ? .56 : .34)) / w); return { b, a, w: w * k, h: h * k, need: Math.max(w * k, Math.max(Math.min(b.name.length, 20) * 8.2, 134)) + gap };
@@ -68,10 +68,16 @@ function ago(t, now) {
 const tag = b => { const u = usual(b, b.last); return u ? `<small class="us ${u}">${USUAL[u]}</small>` : '' };
 const X = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg>';
 const SPK = '<svg class="spk" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9v6h4l5 5V4L7 9z" fill="currentColor"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>';
+/* How close the latest call sounded (near.py): 1 far, 2 medium, 3 close; or perhaps flying over. */
+const NEAR = ['', 'far', 'medium', 'close'];
+const ring = n => `<svg class="nr" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8" opacity=".55"/>${n < 3 ? '<circle cx="12" cy="12" r="1.8" fill="currentColor" opacity=".7"/>' : ''}<circle cx="${[0, 18.4, 15.8, 12][n]}" cy="${[0, 5.6, 8.2, 12][n]}" r="4.4" fill="currentColor"/></svg>`; // the station in the middle, the bird at the edge, halfway or right there
+const WING = '<svg class="nr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1.5 9.5c4.5-3 8-1.5 10.5 5 2.5-6.5 6-8 10.5-5"/></svg>';
+const nearWord = b => b.near?.up ? 'overhead?' : NEAR[b.near?.last || 0], nearIcon = b => b.near?.up ? WING : b.near?.last ? ring(b.near.last) : '', nearSay = b => b.near?.up ? 'may be flying over' : b.near?.last ? `sounds ${NEAR[b.near.last]}` : '';
+const NEARKEY = `${ring(3)}close ${ring(2)}medium ${ring(1)}far ${WING}overhead?`;
 const songOf = b => SONGS[b.sci];
 function figure({ b, a, x, y, w, h }, i) {
   const so = songOf(b);
-  return `<figure class="bird" style="left:${n1(x)}px;top:${n1(y)}px;width:${n1(w)}px;--d:${(i * 1.7 % 11).toFixed(1)}s" data-sci="${esc(b.sci)}"><button class="hit" data-open="${esc(b.sci)}" aria-label="About the ${esc(b.name)}"><img class="${a.at}" src="${esc(src(a))}" width="${Math.round(w)}" height="${Math.round(h)}" alt=""></button><figcaption data-open="${esc(b.sci)}"><span class="nm">${esc(b.name)}${so ? `<button class="spb" data-song="${esc(b.sci)}" aria-label="Play the ${esc(b.name)}">${SPK}</button>` : ''}</span>${tag(b)}<small class="ago"></small></figcaption></figure>`;
+  return `<figure class="bird" style="left:${n1(x)}px;top:${n1(y)}px;width:${n1(w)}px;--d:${(i * 1.7 % 11).toFixed(1)}s" data-sci="${esc(b.sci)}"><button class="hit" data-open="${esc(b.sci)}" aria-label="About the ${esc(b.name)}"><img class="${a.at}" src="${esc(src(a))}" width="${Math.round(w)}" height="${Math.round(h)}" alt=""></button><figcaption data-open="${esc(b.sci)}"><span class="nm">${esc(b.name)}${so ? `<button class="spb" data-song="${esc(b.sci)}" aria-label="Play the ${esc(b.name)}">${SPK}</button>` : ''}</span>${tag(b)}<small>${nearIcon(b)}<span class="ago"></span></small></figcaption></figure>`;
 }
 
 /* ---------- the chart ---------- */
@@ -91,6 +97,7 @@ const CSS = `:host{display:block;height:calc(100vh - var(--header-height,56px));
 .ttl h1{font:italic 400 32px/36px Cochin,Baskerville,"Hoefler Text","Palatino Linotype",Palatino,Georgia,serif;color:#4a3c2c}
 figcaption{text-align:center;font:italic 400 19px/22px Cochin,Baskerville,"Hoefler Text","Palatino Linotype",Palatino,Georgia,serif;letter-spacing:.01em;color:#5a4a38;white-space:nowrap;width:max-content;position:relative;left:50%;transform:translateX(-50%);text-shadow:0 0 3px #f8f5ea,0 0 6px #f8f5ea,0 0 10px #f8f5ea}
 figcaption small{display:block;font-size:14px;line-height:16px;color:#6f5f4b}
+figcaption .nr,.nk .nr{width:16px;height:16px;vertical-align:-3px;margin-right:4px}.nk{margin:3px 0 0;font-size:14px;line-height:19px;color:#454b42}.nk .nr{margin:0 3px 0 7px}.hd .nk{margin:0}.pb .nr{width:22px;height:22px;vertical-align:-5px;margin-right:6px}
 figcaption .u{color:#7a4a12;font-weight:600}figcaption .r{color:#a3201c;font-weight:700}#plot text.u,#plot tspan.u{fill:#7a4a12;font-weight:600}#plot text.r,#plot tspan.r{fill:#a3201c;font-weight:700}.tip .r{color:#a3201c}
 .hit{display:block;width:100%}[data-song]{cursor:pointer;-webkit-tap-highlight-color:transparent}.nm{position:relative}.spk{width:15px;height:15px;opacity:.6;position:absolute}.sing .spk{opacity:1;color:#1f6b3a;animation:pulse 1s ease-in-out infinite}.sing .nm{color:#1f6b3a}@keyframes pulse{50%{opacity:.35}}
 .pl{position:absolute}.ps{width:40px;height:40px}.ps .spk{left:6px;top:12px}.spb{position:absolute;left:100%;top:-9px;width:44px;height:40px}.spb .spk{left:3px;top:13px}
@@ -112,12 +119,12 @@ figcaption .u{color:#7a4a12;font-weight:600}figcaption .r{color:#a3201c;font-wei
 .bird img{transform-origin:50% 80%;animation:sway 11s var(--d) ease-in-out infinite}.bird img.air{animation-name:glide}
 @keyframes sway{0%,70%,100%{transform:none}78%{transform:rotate(-1.3deg)}88%{transform:rotate(1deg)}}
 @keyframes glide{0%,100%{transform:none}35%{transform:translate(5px,-6px) rotate(-1.2deg)}70%{transform:translate(-4px,3px) rotate(.8deg)}}
-.ttl{max-width:280px;position:absolute;top:14px;right:18px;text-align:right;text-shadow:0 0 8px #f8f5ea,0 0 8px #f8f5ea,0 0 3px #f8f5ea;pointer-events:none}
+.ttl{max-width:296px;position:absolute;top:14px;right:18px;text-align:right;text-shadow:0 0 8px #f8f5ea,0 0 8px #f8f5ea,0 0 3px #f8f5ea;pointer-events:none}
 h1{font-size:25px;line-height:1.15;margin:0;font-weight:700;letter-spacing:-.01em}.sub{margin:2px 0 0;font-size:16px;color:#454b42}
 #chart{background:#f7f3e7;padding:16px 22px 66px;display:flex;flex-direction:column}
 #chart .hd{display:flex;justify-content:space-between;align-items:baseline;gap:4px 24px;flex-wrap:wrap;margin-bottom:8px}#chart .sub{color:var(--soft)}
 #plot{flex:1;min-height:0;display:flex;flex-direction:column}#rowsc{flex:0 1 auto;min-height:0;scrollbar-width:thin}#rows{position:relative}#rows>svg{display:block;width:100%;touch-action:pan-y}#axis{flex:none;height:24px;width:100%;display:block;overflow:visible}
-#plot text{fill:var(--ink)}#plot .ax{fill:var(--soft);font-size:14px}#plot .bn{font-size:17px;font-weight:600}#plot .ct{font-size:19px;font-weight:700;text-anchor:end}#plot .pk{font-size:14px;fill:var(--soft);text-anchor:end}
+#plot text{fill:var(--ink)}#plot tspan.nw{fill:var(--soft);font-weight:400}#plot .ax{fill:var(--soft);font-size:14px}#plot .bn{font-size:17px;font-weight:600}#plot .ct{font-size:19px;font-weight:700;text-anchor:end}#plot .pk{font-size:14px;fill:var(--soft);text-anchor:end}
 .tip{position:absolute;pointer-events:none;background:#fffdf7;border:1.5px solid var(--ink);border-radius:10px;padding:7px 11px;font-size:15px;line-height:1.3;white-space:nowrap;z-index:3}.tip b{display:block}
 .nav{position:absolute;left:0;right:0;bottom:max(10px,env(safe-area-inset-bottom));display:flex;justify-content:center;pointer-events:none;z-index:2}
 .nav>div{display:flex;pointer-events:auto;background:#fffdf7ee;border:1.5px solid #cfd0c0;border-radius:24px;padding:2px}
@@ -125,7 +132,7 @@ h1{font-size:25px;line-height:1.15;margin:0;font-weight:700;letter-spacing:-.01e
 .note{position:absolute;left:18px;bottom:66px;max-width:min(420px,calc(100% - 36px));background:#fffdf7;border:1.5px solid var(--ink);border-radius:14px;padding:10px 14px;font-size:15px;line-height:1.4;z-index:2}.note:empty,.tip[hidden]{display:none}
 .none{margin:auto;text-align:center;font-size:19px;color:var(--soft)}
 @media(max-width:600px){.ttl{left:14px;right:14px;top:10px;max-width:none}h1{font-size:22px}.ttl h1{font-size:27px;line-height:30px}#chart{padding:12px 12px 66px}#plot .bn{font-size:15px}.note{left:12px;bottom:62px}}
-@media(max-height:480px){.ttl{max-width:none;display:flex;gap:12px;align-items:baseline}}
+@media(max-height:480px){.ttl{max-width:none;display:flex;gap:12px;align-items:baseline}.nk{display:none}}
 @media(prefers-reduced-motion:reduce){.bird img{animation:none}.scr,.scr.on{transition:none}}`;
 
 /* Pretend calls for the preview, before the microphone is up. */
@@ -153,6 +160,10 @@ function yearSvg(sci) { // 48 quarter months, taller means more usual
   const q = SEASON?.[sci]; if (!q) return ''; const now = new Date(), at = now.getMonth() * 4 + Math.min(3, Math.floor((now.getDate() - 1) / 7)), HT = { c: 44, u: 27, r: 9 }, F = { c: '#1f6b3a', u: '#b07a2c', r: '#c9c2ad' };
   return `<svg class="yr" viewBox="0 0 480 78" role="img" aria-label="How usual it is here through the year: ${MON.map((m, i) => `${m} ${USUAL[[...q.slice(i * 4, i * 4 + 4)].sort()[0]].toLowerCase()}`).join(', ')}">${[...q].map((c, i) => `<rect x="${i * 10 + 1}" y="${54 - HT[c]}" width="8" height="${HT[c]}" rx="2" fill="${F[c]}"/>`).join('')}<path d="M${at * 10 + 5} 57l5 7h-10z" fill="#2a2420"/>${MON.map((m, i) => `<text x="${i * 40 + 20}" y="76" text-anchor="middle" font-size="13" fill="#5d6358">${m}</text>`).join('')}</svg><div class="key">${['c', 'u', 'r'].filter(c => q.includes(c)).map(c => `<span><i style="background:${F[c]}"></i>${USUAL[c]}</span>`).join('')}</div>`;
 }
+function nearHtml(b) {
+  const q = b.near, [f, m, c] = q.n;
+  return `<h3>How close it sounds</h3><p>${nearIcon(b)}The latest call ${nearSay(b)}. This week: ${c} close, ${m} medium, ${f} far.${q.over ? ` ${q.over === 1 ? 'One call' : `${q.over} calls`} may have come from a bird flying over.` : ''}</p><p class="sm">A rough guide, not a distance. It goes by how much the call stands out from the background, allowing for the size of the bird. A bird that faces away or sings softly sounds farther than it is. Flying over is a guess for faint calls of geese, swans and gulls, and for night calls in the migration season.</p>`;
+}
 function sheet(d, l, b, u, so, hass) {
   // sources: Wikipedia is 1, then the works its sentences rest on, then the data behind the map and the figures
   const src = [`${link(d.wiki.url, `“${d.wiki.title}”, Wikipedia`)}, the version read on ${esc(d.got)}. Text under ${link('https://creativecommons.org/licenses/by-sa/4.0/', 'CC BY-SA 4.0')}, shortened.`];
@@ -162,7 +173,7 @@ function sheet(d, l, b, u, so, hass) {
   const f = d.facts, g = f.mass, oz = g / 28.3495, w = g >= 1000 ? `${n1(g / 1000)} kg (${n1(oz / 16)} lb)` : `${g < 20 ? n1(g) : Math.round(g)} g (${oz >= 16 ? n1(oz / 16) + ' lb' : n1(oz) + ' oz'})`, M = l ? mapSvg(d, l, hass) : null, mv = d.parts.find(p => p.k === 'move');
   const part = p => `<h3>${p.t}</h3><p>${say(p.x)}</p>`;
   return `<div class="c"><h3>Where it is reported</h3>${M?.kinds.length ? `${M.svg}<div class="key">${M.kinds.map(k => `<span><i style="background:${COL[k]}"></i>${KEY[k]}</span>`).join('')}</div><p class="sm">Strong color: reported most often, compared with other birds there. Pale: now and then. Blank can also mean few birders. Winter is December to February, summer June to August. ${c(G)}</p>` : '<p>No map for this bird.</p>'}</div>
-<div class="c">${d.about.length ? `<h3>The bird</h3>${d.as && d.as.toLowerCase() !== b.name.toLowerCase() ? `<p class="sm">The station calls it ${esc(b.name)}. These notes are about the ${esc(d.as)}, the one that lives here.</p>` : ''}<p>${say(d.about)}</p>` : ''}${mv ? part(mv) : `<h3>Migration</h3><p>${MOVE[f.move]}${c(A)}</p>`}<h3>Here through the year</h3>${N ? `${yearSvg(d.sci)}<p class="sm">How likely birders' lists say it is around here. The mark is today. ${c(N)}</p>` : '<p>Not on the list of birds expected around here, so treat it as rare or a mistake.</p>'}<p>Heard ${many(b.week, 'time')} by the station ${STILL ? `in the week to ${dayOf(STILL.at)}` : 'in the last seven days'}${b.last ? `, last ${ago(b.last, Date.now() / 1000)}` : ''}.</p></div>
+<div class="c">${d.about.length ? `<h3>The bird</h3>${d.as && d.as.toLowerCase() !== b.name.toLowerCase() ? `<p class="sm">The station calls it ${esc(b.name)}. These notes are about the ${esc(d.as)}, the one that lives here.</p>` : ''}<p>${say(d.about)}</p>` : ''}${mv ? part(mv) : `<h3>Migration</h3><p>${MOVE[f.move]}${c(A)}</p>`}<h3>Here through the year</h3>${N ? `${yearSvg(d.sci)}<p class="sm">How likely birders' lists say it is around here. The mark is today. ${c(N)}</p>` : '<p>Not on the list of birds expected around here, so treat it as rare or a mistake.</p>'}<p>Heard ${many(b.week, 'time')} by the station ${STILL ? `in the week to ${dayOf(STILL.at)}` : 'in the last seven days'}${b.last ? `, last ${ago(b.last, Date.now() / 1000)}` : ''}.</p>${b.near?.last ? nearHtml(b) : ''}</div>
 <div class="full c"><h3>In short</h3><dl><dt>Weight</dt><dd>${w} on average ${c(A)}</dd><dt>Lives in</dt><dd>${esc(f.habitat.toLowerCase().replace('human modified', 'towns, farms and gardens'))} ${c(A)}</dd><dt>Eats mostly</dt><dd>${esc(FOOD[f.food] || f.food)} ${c(A)}</dd>${I ? `<dt>Worldwide</dt><dd>${esc(RED[d.iucn.code] || d.iucn.code)} on the Red List ${c(I)}</dd>` : ''}${P ? `<dt>Recording</dt><dd>by ${esc(so.by)} ${c(P)}</dd>` : ''}</dl>${d.parts.filter(p => p.k !== 'move').map(part).join('')}</div>
 <div class="full c"><h3>Sources</h3><p class="sm">The passages are Wikipedia's own sentences. A number is the work Wikipedia gives for that sentence; [1] alone means Wikipedia names none for it. We did not check those works ourselves.</p><ol>${src.map((h, i) => `<li id="r${i + 1}" tabindex="-1"><b>${i + 1}</b><span>${h}</span></li>`).join('')}</ol></div>`;
 }
@@ -230,7 +241,7 @@ class BirdsongCard extends HTMLElement {
     this._seats = compose(birds, w, h, tall); const more = birds.filter(b => !plate(b.name)).map(b => { const u = usual(b, b.last); return b.name + (u && u !== 'c' ? ` (${USUAL[u].toLowerCase()})` : '') });
     const day = birds.filter(b => b.day).sort((a, b) => b.day - a.day || a.name.localeCompare(b.name));
     this._rows = day;
-    const calls = birds.reduce((a, b) => a + b.week, 0); let gs = birds.length ? `${d.sample ? 'Sample birds, until the microphone is set up' : `${many(birds.length, 'kind')}, ${many(calls, 'call')}${d.web ? `. Updated ${ago(d.now, Date.now() / 1000 + d.shift)}${Math.abs(d.shift) > 60 ? '. New Jersey time' : ''}` : STILL ? `, up to ${new Date(STILL.at * 1000).toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' })}` : ''}`}` : 'None yet. Listening.'; if (more.length) gs += `. Also heard: ${more.slice(0, 2).join(', ')}${more.length > 2 ? ` and ${more.length - 2} more` : ''}`;
+    const calls = birds.reduce((a, b) => a + b.week, 0); let gs = birds.length ? `${d.sample ? 'Sample birds, until the microphone is set up' : `${many(birds.length, 'kind')}, ${many(calls, 'call')}${d.web ? `. Updated ${ago(d.now, Date.now() / 1000 + d.shift)}${Math.abs(d.shift) > 60 ? ', NJ time' : ''}` : STILL ? `, up to ${new Date(STILL.at * 1000).toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' })}` : ''}`}` : 'None yet. Listening.'; if (more.length) gs += `. Also heard: ${more.slice(0, 2).join(', ')}${more.length > 2 ? ` and ${more.length - 2} more` : ''}`;
     this._river(gs); this._chart();
     this.$('note').textContent = d.sample ? '' : !d.setup ? 'The bird station isn\'t connected yet. Add it in Home Assistant under Settings, Devices & services, Birdsong.' : d.error === 'home' ? `Can't ${this._cfg.web ? 'load the newest birds' : 'reach Home Assistant'}. Trying again every minute.` : d.web && Date.now() / 1000 + d.shift - d.now > 3600 ? 'The station hasn\'t sent anything for a while. These are the last birds it sent.' : d.error ? `${{ offline: 'The bird station isn\'t answering', login: 'The bird station asks for a login' }[d.error] || 'The bird station gave an odd answer'}${d.last_ok ? `. Last heard from ${new Date(d.last_ok * 1000).toLocaleString('en-US', { weekday: 'short', hour: 'numeric', minute: '2-digit' })}` : ''}.` : '';
     this._show();
@@ -238,8 +249,8 @@ class BirdsongCard extends HTMLElement {
   /* One stretch of river per screen height, under each other; scrolling stops at whole stretches. The river itself stays put. */
   _river(sub) {
     const el = this.$('birds'), at = el.scrollTop, S = this._seats.length ? this._seats : [[]], all = S.flat(), t = Date.now() / 1000 + (this._d.shift || 0); let i = 0;
-    const html = S.map((L, n) => `<div class="stretch">${L.map(x => figure(x, i++)).join('')}${n ? '' : `<div class="ttl"><h1>${esc(this._cfg.title)}</h1><p class="sub">${esc(sub)}</p></div>`}</div>`).join('');
-    if (this._gh !== html) { this._gh = html; el.innerHTML = html; el.scrollTop = at; el.setAttribute('aria-label', all.length ? 'Birds heard: ' + all.map(x => x.b.name + (usual(x.b, x.b.last) ? ` (${USUAL[usual(x.b, x.b.last)].toLowerCase()})` : '')).join(', ') : 'An empty river') }
+    const html = S.map((L, n) => `<div class="stretch">${L.map(x => figure(x, i++)).join('')}${n ? '' : `<div class="ttl"><h1>${esc(this._cfg.title)}</h1><p class="sub">${esc(sub)}</p>${all.some(x => x.b.near?.last) ? `<p class="nk">${NEARKEY}</p>` : ''}</div>`}</div>`).join('');
+    if (this._gh !== html) { this._gh = html; el.innerHTML = html; el.scrollTop = at; el.setAttribute('aria-label', all.length ? 'Birds heard: ' + all.map(x => x.b.name + (usual(x.b, x.b.last) || x.b.near?.last ? ` (${[usual(x.b, x.b.last) && USUAL[usual(x.b, x.b.last)].toLowerCase(), nearSay(x.b)].filter(Boolean).join(', ')})` : '')).join(', ') : 'An empty river') }
     el.querySelectorAll('.ago').forEach((e, n) => { const v = all[n]?.b.last ? ago(all[n].b.last, t) : ''; if (e.textContent !== v) e.textContent = v });
   }
   _show() { const g = this._kind === 'garden'; this.$('garden').classList.toggle('on', g); this.$('chart').classList.toggle('on', !g); this._hover(null); this._nav(); this._mark() }
@@ -252,7 +263,7 @@ class BirdsongCard extends HTMLElement {
     const d = this._d, rows = this._rows || [], w = this._w, h = this._h, nar = w < 600, total = (d.birds || []).reduce((a, b) => a + b.day, 0), kinds = (d.birds || []).filter(b => b.day).length;
     this.$('cs').textContent = d.sample ? 'Sample birds, until the microphone is set up' : total ? `${STILL ? `24 hours to ${ago(STILL.at)}` : 'Last 24 hours'}: ${many(kinds, 'kind')}, ${many(total, 'call')}. Taller means more calls.` : 'Last 24 hours';
     const plot = this.$('rows'), axis = this.$('axis'); if (!rows.length) { plot.innerHTML = '<p class="none">No birds heard in the last 24 hours.</p>'; axis.innerHTML = ''; this._geo = null; return }
-    const PW = this.$('rowsc').clientWidth, PH = this.$('plot').clientHeight, x0 = nar ? 8 : 226, x1 = PW - (nar ? 8 : 116), top = 4, rh = Math.max(nar ? 66 : 60, Math.min(nar ? 92 : 84, (PH - 24 - top) / rows.length)), X = t => x0 + (t - d.start) / 86400 * (x1 - x0), end = d.start + 86400, bot = top + rh * rows.length; let hrs = '';
+    const PW = this.$('rowsc').clientWidth, PH = this.$('plot').clientHeight, x0 = nar ? 8 : 252, x1 = PW - (nar ? 8 : 116), top = 4, rh = Math.max(nar ? 66 : 60, Math.min(nar ? 92 : 84, (PH - 24 - top) / rows.length)), X = t => x0 + (t - d.start) / 86400 * (x1 - x0), end = d.start + 86400, bot = top + rh * rows.length; let hrs = '';
     const max = Math.max(1, ...(d.birds || []).flatMap(b => b.slots)), lat = this._hass.config?.latitude ?? 40.4, lon = this._hass.config?.longitude ?? -74; let o = '';
     // night, from sunset to sunrise
     let prev = d.start, dark = []; for (let k = -1; k <= 2; k++) { const z = STILL?.shift || d.shift || 0, s = sun(d.start - z + k * 86400, lat, lon); if (s) dark.push(s.map(v => v + z)) }
@@ -265,7 +276,7 @@ class BirdsongCard extends HTMLElement {
       const pk = q.indexOf(Math.max(...q)), when = `most ${clock(d.start + pk * 900)}`, u = usual(b, b.last);
       if (i) o += `<line x1="0" x2="${PW}" y1="${n1(top + rh * i)}" y2="${n1(top + rh * i)}" stroke="#dcd9c9" stroke-width="1"/>`;
       if (nar) o += `${pic(a, 0, top + rh * i + 1, 28, 24)}<text class="bn" data-i="${i}" x="32" y="${n1(top + rh * i + 18)}">${esc(b.name)}</text><text class="pk" x="${PW - 4}" y="${n1(top + rh * i + 18)}">${u ? `<tspan class="${u}">${USUAL[u]}</tspan>, ` : ''}${many(b.day, 'call')}</text>`;
-      else { o += `${pic(a, 0, top + rh * i + 3, 68, rh - 6)}<text class="bn" data-i="${i}" x="74" y="${n1(top + rh * (i + .5) + (u ? 1 : 6))}">${esc(b.name)}</text>${u ? `<text class="ax us ${u}" data-i="${i}" x="74" y="${n1(top + rh * (i + .5) + 18)}">${USUAL[u]}</text>` : ''}<text class="ct" x="${PW}" y="${n1(top + rh * (i + .5) + 1)}">${b.day}</text><text class="pk" x="${PW}" y="${n1(top + rh * (i + .5) + 18)}">${when}</text>` }
+      else { o += `${pic(a, 0, top + rh * i + 3, 68, rh - 6)}<text class="bn" data-i="${i}" x="74" y="${n1(top + rh * (i + .5) + (u ? 1 : 6))}">${esc(b.name)}</text>${u ? `<text class="ax us ${u}" data-i="${i}" x="74" y="${n1(top + rh * (i + .5) + 18)}">${USUAL[u]}${nearWord(b) ? `<tspan class="nw">, ${nearWord(b)}</tspan>` : ''}</text>` : ''}<text class="ct" x="${PW}" y="${n1(top + rh * (i + .5) + 1)}">${b.day}</text><text class="pk" x="${PW}" y="${n1(top + rh * (i + .5) + 18)}">${when}</text>` }
       o += `<path d="${p} Z" fill="${c}"/><path d="${p}" fill="none" stroke="#2a2420" stroke-width="1.5" stroke-linejoin="round"/>`;
     });
     axis.innerHTML = hrs; plot.innerHTML = `<svg height="${n1(bot)}" role="img" aria-label="${esc('Calls in the last 24 hours. ' + rows.map(b => `${b.name} ${b.day}${usual(b, b.last) ? ', ' + USUAL[usual(b, b.last)].toLowerCase() : ''}`).join(', '))}">${o}<line id="cur" y1="${top}" y2="${n1(bot)}" stroke="#2a2420" stroke-width="1.4" visibility="hidden"/></svg>`;
