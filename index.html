@@ -16,7 +16,7 @@ async function birds() {
   return { ...D, setup: true, web: true };
 }
 try {
-  await import('./birdsong-card.js?v=11');
+  await import('./birdsong-card.js?v=12');
   const card = document.createElement('birdsong-card'); card.setConfig({ title: 'Birds heard this week', web: true });
   card.hass = { config: { latitude: 40.5, longitude: -74.0 }, callWS: birds };
   document.getElementById('wait').remove(); document.body.append(card);

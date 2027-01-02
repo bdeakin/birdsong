@@ -125,7 +125,7 @@ h1{font-size:25px;line-height:1.15;margin:0;font-weight:700;letter-spacing:-.01e
 #chart .hd{display:flex;justify-content:space-between;align-items:baseline;gap:4px 24px;flex-wrap:wrap;margin-bottom:8px}#chart .sub{color:var(--soft)}
 #plot{flex:1;min-height:0;display:flex;flex-direction:column}#rowsc{flex:0 1 auto;min-height:0;scrollbar-width:thin}#rows{position:relative}#rows>svg{display:block;width:100%;touch-action:pan-y}#axis{flex:none;height:24px;width:100%;display:block;overflow:visible}
 #plot text{fill:var(--ink)}#plot tspan.nw{fill:var(--soft);font-weight:400}#plot .ax{fill:var(--soft);font-size:14px}#plot .bn{font-size:17px;font-weight:600}#plot .ct{font-size:19px;font-weight:700;text-anchor:end}#plot .pk{font-size:14px;fill:var(--soft);text-anchor:end}
-.tip{position:absolute;pointer-events:none;background:#fffdf7;border:1.5px solid var(--ink);border-radius:10px;padding:7px 11px;font-size:15px;line-height:1.3;white-space:nowrap;z-index:3}.tip b{display:block}
+.tip{position:absolute;pointer-events:none;background:#fffdf7;border:1.5px solid var(--ink);border-radius:10px;padding:7px 11px;font-size:15px;line-height:1.3;white-space:nowrap;z-index:3}.tip b{display:block}.tip .nr{width:18px;height:18px;vertical-align:-4px;margin-right:4px}.nq{margin-right:8px}
 .nav{position:absolute;left:0;right:0;bottom:max(10px,env(safe-area-inset-bottom));display:flex;justify-content:center;pointer-events:none;z-index:2}
 .nav>div{display:flex;pointer-events:auto;background:#fffdf7ee;border:1.5px solid #cfd0c0;border-radius:24px;padding:2px}
 .nav button{height:42px;padding:0 17px;border-radius:21px;font-size:15px;font-weight:600;color:#4d5349}.nav button.on{background:#dfe8d2;color:var(--ink)}.nav #more{padding:0 13px;display:grid;place-items:center}.nav #more:disabled{opacity:.25;cursor:default}.nav svg{width:19px;height:19px}
@@ -159,6 +159,11 @@ function mapSvg(d, l, hass) {
 function yearSvg(sci) { // 48 quarter months, taller means more usual
   const q = SEASON?.[sci]; if (!q) return ''; const now = new Date(), at = now.getMonth() * 4 + Math.min(3, Math.floor((now.getDate() - 1) / 7)), HT = { c: 44, u: 27, r: 9 }, F = { c: '#1f6b3a', u: '#b07a2c', r: '#c9c2ad' };
   return `<svg class="yr" viewBox="0 0 480 78" role="img" aria-label="How usual it is here through the year: ${MON.map((m, i) => `${m} ${USUAL[[...q.slice(i * 4, i * 4 + 4)].sort()[0]].toLowerCase()}`).join(', ')}">${[...q].map((c, i) => `<rect x="${i * 10 + 1}" y="${54 - HT[c]}" width="8" height="${HT[c]}" rx="2" fill="${F[c]}"/>`).join('')}<path d="M${at * 10 + 5} 57l5 7h-10z" fill="#2a2420"/>${MON.map((m, i) => `<text x="${i * 40 + 20}" y="76" text-anchor="middle" font-size="13" fill="#5d6358">${m}</text>`).join('')}</svg><div class="key">${['c', 'u', 'r'].filter(c => q.includes(c)).map(c => `<span><i style="background:${F[c]}"></i>${USUAL[c]}</span>`).join('')}</div>`;
+}
+/* one quarter hour, closest first */
+function nearSlot(b, j) {
+  const q = b.near?.slots?.[j]; if (!q) return ''; const left = b.slots[j] - q.reduce((a, v) => a + v, 0);
+  return `<br>${[[2, ring(3), 'close'], [1, ring(2), 'medium'], [0, ring(1), 'far'], [3, WING, 'overhead?']].filter(x => q[x[0]]).map(([i, ic, w]) => `<span class="nq">${ic}${b.slots[j] > 1 ? q[i] + ' ' : ''}${w}</span>`).join(' ')}${left > 0 ? ` <span class="nq">${left} not measured</span>` : ''}`;
 }
 function nearHtml(b) {
   const q = b.near, [f, m, c] = q.n;
@@ -289,7 +294,7 @@ class BirdsongCard extends HTMLElement {
     const tip = this.$('tip'), g = this._geo, cur = this.$('cur'), hide = () => { tip.hidden = true; cur?.setAttribute('visibility', 'hidden') }; if (!e || !g || this._at || e.target.closest?.('[data-song],[data-open]')) return hide();
     const R = this.$('rows').getBoundingClientRect(), A = this.getBoundingClientRect(), x = e.clientX - R.left, y = e.clientY - R.top, r = Math.floor((y - g.top) / g.rh), j = Math.floor((x - g.x0) / (g.x1 - g.x0) * 96), b = g.rows[r]; if (!b || j < 0 || j > 95) return hide();
     const t = this._d.start + j * 900, X = g.x0 + (j + .5) * (g.x1 - g.x0) / 96; cur.setAttribute('x1', X); cur.setAttribute('x2', X); cur.setAttribute('visibility', 'visible');
-    const us = usual(b, b.last); tip.innerHTML = `<b>${esc(b.name)}</b>${clock(t)} to ${clock(t + 900)}: ${b.slots[j] ? many(b.slots[j], 'call') : 'none'}${us ? `<br><span class="${us}">${USUAL[us]} here in ${season(b.last)}</span>` : ''}`; tip.hidden = false;
+    const us = usual(b, b.last); tip.innerHTML = `<b>${esc(b.name)}</b>${clock(t)} to ${clock(t + 900)}: ${b.slots[j] ? many(b.slots[j], 'call') : 'none'}${nearSlot(b, j)}${us ? `<br><span class="${us}">${USUAL[us]} here in ${season(b.last)}</span>` : ''}`; tip.hidden = false;
     const tw = tip.offsetWidth, px = R.left - A.left + X; tip.style.left = Math.max(6, Math.min(A.width - tw - 6, px + 14 + tw > A.width ? px - tw - 14 : px + 14)) + 'px'; tip.style.top = Math.max(4, R.top - A.top + g.top + g.rh * r - tip.offsetHeight - 4) + 'px';
   }
 }
